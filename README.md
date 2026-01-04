@@ -1,2 +1,5 @@
-# js-search-filter
-Real-time search filter using JavaScript
+# JS Search Filter
+
+A real-time search filter built using JavaScript.
+
+This project demonstrates input handling and dynamic list filtering.
